@@ -5,7 +5,3 @@
 
 <p align="center"><b>Welcome to the FashionWardrobe wiki!</b></p>
 
-| # | Table of Contents |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
