@@ -2,14 +2,14 @@
 | --- | --- |
 | 1 | [Introduction](https://github.com/sampda/FashionWardrobe/wiki/Introduction) |
 | 2 | [Literature Survey](https://github.com/sampda/FashionWardrobe/wiki/Literature Survey ) |
-| 3 | [Scope & Objective](https://github.com/sampda/FashionWardrobe/wiki/Introduction) |
-| 4 | [Software & Technologies](#technologies) |
-| 4.1 | [Eclipse Neon](#Eclipse Neon) |
-| 4.2 | [Maven](#technologies) |
-| 4.3 | [Tomcat Server](#technologies) |
-| 4.4 | [H2 Database](#technologies) |
-| 4.5 | [Spring MVC](#technologies) |
-| 5 | [ScreenShots](#screenshots--information) |
-| 6 | [Limitations](#technologies) |
-| 7 | [Conclusion](#technologies) |
+| 3 | [Scope & Objective](https://github.com/sampda/FashionWardrobe/wiki/Scope & Objective) |
+| 4 | [Software & Technologies](https://github.com/sampda/FashionWardrobe/wiki/Software & Technologies) |
+| 4.1 | [Eclipse Neon](https://github.com/sampda/FashionWardrobe/wiki/Eclipse Neon) |
+| 4.2 | [Maven](https://github.com/sampda/FashionWardrobe/wiki/Maven) |
+| 4.3 | [Tomcat Server](https://github.com/sampda/FashionWardrobe/wiki/Tomcat Server) |
+| 4.4 | [H2 Database](https://github.com/sampda/FashionWardrobe/wiki/H2 Database) |
+| 4.5 | [Spring MVC](https://github.com/sampda/FashionWardrobe/wiki/Spring MVC) |
+| 5 | [ScreenShots](https://github.com/sampda/FashionWardrobe/wiki/ScreenShots) |
+| 6 | [Limitations](https://github.com/sampda/FashionWardrobe/wiki/Limitations) |
+| 7 | [Conclusion](https://github.com/sampda/FashionWardrobe/wiki/Conclusion) |
 
