@@ -1,29 +1,12 @@
-Apache Tomcat, often referred to as Tomcat Server, is an open-source Java Servlet Container developed by the Apache Software Foundation (ASF). Tomcat implements several Java EE specifications including Java Servlet, JavaServer Pages (JSP), Java EL, and WebSocket, and provides a "pure Java" HTTP web server environment in which Java code can run.
+Apache Tomcat, is an open source web server and servlet container developed by the Apache SoftwareFoundation. Basically, it implements the Java Servlet and the JavaServer Pages (JSP) specifications from Sun Microsystem, and provides a "pure Java" HTTP web server environment for Java code to run in. In the simplest configuration Tomcat runs in a single operating system process. The process runs a Java virtual machine (JVM) and every single HTTP request from a browser to Tomcat is processed in the Tomcat process in a separate thread.
+Apache Tomcat includes tools for configuration and management, but can also be configured by editing XML configuration files.
 
-Tomcat is developed and maintained by an open community of developers under the auspices of the Apache Software Foundation, released under the Apache License 2.0 license, and is open-source software.
+In simple words, Tomcat acts or behaves as a development server on your desktop to use for testing when building applications that use JSF 2, servlets/JSP, or other Java-based dynamic Web technologies. Regardless of what deployment server you use, you'll want a standalone server on your desktop to use for development. By far the best way to use Tomcat for development purposes is from inside Eclipse or another IDE.
 
-## Core Components
-
-### Catalina
-
-Catalina is Tomcat's servlet container. Catalina implements Sun Microsystems's specifications for servlet and JavaServer Pages (JSP). In Tomcat, a Realm element represents a "database" of usernames, passwords, and roles (similar to Unix groups) assigned to those users.
-
-### Coyote
-
-Coyote is a Connector component for Tomcat that supports the HTTP 1.1 protocol as a web server. This allows Catalina, nominally a Java Servlet or JSP container, to also act as a plain web server that serves local files as HTTP documents.
-
-### Jasper
-
-Jasper is Tomcat's JSP Engine. Jasper parses JSP files to compile them into Java code as servlets (that can be handled by Catalina). At runtime, Jasper detects changes to JSP files and recompiles them.
-
-### Cluster
-
-This component has been added to manage large applications. It is used for load balancing that can be achieved through many techniques. Clustering support currently requires the JDK version 1.5 or later.
-
-### High Availability
-
-A high-availability feature has been added to facilitate the scheduling of system upgrades (e.g. new releases, change requests) without affecting the live environment. This is done by dispatching live traffic requests to a temporary server on a different port while the main server is upgraded on the main port. It is very useful in handling user requests on high-traffic web applications.
-
-### Web Application
-
-It has also added user- as well as system-based web applications enhancement to add support for deployment across the variety of environments. It also tries to manage sessions as well as applications across the network.
+Now about how to use 'em, I strongly recommend that you use Tomcat inside Eclipse/NetBeans or other IDE, instead of trying to manually deploy apps and start/stop Tomcat. The time it takes to download the IDE and learn the bare bones basics of use will be quickly made up for by the simplification in development, debugging, and deployment. I'm providing with a quick summary on how to configure Tomcat in Eclipse:
+* Install Java. Make sure you have Java 7 or Java 6 installed.
+* Unzip Tomcat. Unzip tomcat-7.0.34-preconfigured.zip. (If possible download the latest version of Apache Tomcat)
+* Download Eclipse 4.4 (Luna). Install Eclipse 4.4 (Luna).
+* Tell Eclipse about Tomcat. Start Eclipse and go to the Workbench. Click on Servers tab at bottom. R-click>New>Server>Apache>Tomcat v7.0, navigate to Tomcat installation folder (e.g., C:\apache-tomcat-7.0.34), OK.
+* Test the server. Test Tomcat within Eclipse.
+* Adjust Eclipse preferences. Point at your JDK: Window, Preferences, Java, Installed JREs, make sure a JDK (not JRE) is selected. If not, click Add and point at the install location of your JDK. Suppress unnecessary warnings about serialized classes: Window, Preferences, Java, Compiler, Errors/Warnings, change "Serializable class without ..." to "Ignore". Many other personal preferences re font size, indentation style, etc.
