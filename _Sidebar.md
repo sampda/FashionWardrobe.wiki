@@ -1,6 +1,6 @@
 | #| Table of Contents |
 | --- | --- |
-| 1 | [Introduction](/Introduction) |
+| 1 | [Introduction](#/Introduction) |
 | 2 | [Literature Survey](/Literature Survey) |
 | 3 | [Scope & Objective](#Scope $ Objective) |
 | 4 | [Software & Technologies](#technologies) |
