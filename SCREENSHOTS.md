@@ -29,7 +29,7 @@ This page provides information about a particular product and lets the customer 
 
 This is the admin page which provides functions like create, retrieve, delete and update. In this website admin can perform crud for category, subcategory, supplier, product and can enable disable user.
 
-## Functionality
+## Functionalities
 ### SEARCH
 ![](https://github.com/sampda/FashionWardrobe/blob/master/Screenshots/search.png)
 
