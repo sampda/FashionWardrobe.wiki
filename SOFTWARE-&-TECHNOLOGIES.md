@@ -19,6 +19,6 @@
    * Hibernate
 
 3. Back
-   * Spring MVC
+   * [Spring MVC](https://github.com/sampda/FashionWardrobe/wiki/Spring MVC)
    * Spring Security
    * Spring Webflow
