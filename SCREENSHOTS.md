@@ -30,4 +30,28 @@ This page provides information about a particular product and lets the customer 
 This is the admin page which provides functions like create, retrieve, delete and update. In this website admin can perform crud for category, subcategory, supplier, product and can enable disable user.
 
 ## Functionality
+### SEARCH
+![](https://github.com/sampda/FashionWardrobe/blob/master/Screenshots/search.png)
+
+The search function automatically checks while the user fills the search bar if that specific subcategory is available and gives a dropdown list of results found. The user may also search for a product, category etc.
+
+### BUYNOW
+![](https://github.com/sampda/FashionWardrobe/blob/master/Screenshots/buyNow.PNG)
+
+The buy Now function adds a quantity of the product so that user can immediately checkout only for that product. If the checkout is cancelled in between the product is saved in the cart.
+
+### CART
+![](https://github.com/sampda/FashionWardrobe/blob/master/Screenshots/cart.PNG)
+
+The cart function adds more than one quantity of the product and can be checked out. From home page user can add one quantity of the product otherwise can add upto 3 quantities.
+
+### WISHLIST 
+![](https://github.com/sampda/FashionWardrobe/blob/master/Screenshots/wishlist.PNG)
+
+The wishlist is used to store a list of the products that the user would like for future reference. You may add the product from the wishlist directly to your cart.
+
+
+
+
+
 
