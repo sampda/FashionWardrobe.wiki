@@ -1,1 +1,1 @@
-[[https://github.com/sampda/FashionWardrobe/wiki/ECLIPSE NEON]]
+[[ECLIPSE NEON]]
