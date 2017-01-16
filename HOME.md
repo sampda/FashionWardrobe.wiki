@@ -5,11 +5,10 @@
 
 <p align="center"><b>Welcome to the FashionWardrobe wiki!</b></p>
 
-<p align="center"> | #| Table of Contents |
+| #| Table of Contents |
 | --- | --- |
 | 1 | [Introduction](#introduction) |
 | 2 | [Overview](#overview) |
 | 3 | [Tools / Softwares](#tools--softwares) |
 | 4 | [Technologies](#technologies) |
 | 5 | [ScreenShots](#screenshots--information) |
-</p>
