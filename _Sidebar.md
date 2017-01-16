@@ -1,7 +1,7 @@
 | #| Table of Contents |
 | --- | --- |
-| 1 | [Introduction](#introduction) |
-| 2 | [Literature Survey](#Literature Survey) |
+| 1 | [Introduction](/Introduction) |
+| 2 | [Literature Survey](/Literature Survey) |
 | 3 | [Scope & Objective](#Scope $ Objective) |
 | 4 | [Software & Technologies](#technologies) |
 | 4.1 | [Eclipse Neon](#Eclipse Neon) |
