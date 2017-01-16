@@ -1,6 +1,3 @@
-<p align="center"> <img src="https://github.com/sampda/FashionWardrobe/blob/master/FashionWardrobe/src/main/webapp/resources/images/dress1.png" width="100" height="100" /></p>
-<p align="center"><b>FASHION WARDROBE</b></p>
-
 ## INTRODUCTION
 
 E-commerce is fast gaining ground as an accepted and used business paradigm. More and more business houses are implementing web sites providing functionality for performing commercial transactions over the web. It is reasonable to say that the process of shopping on the web is becoming commonplace.
