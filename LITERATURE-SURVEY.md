@@ -9,14 +9,14 @@ technologies, more and more users can be expected to frequently purchase items o
 
 A good e-commerce site should present the following factors to the customers for
 better usability:
-· Knowing when an item was saved or not saved in the shopping cart.
-· Returning to different parts of the site after adding an item to the shopping cart.
-· Easy scanning and selecting items in a list.
-· Effective categorical organization of products.
-· Simple navigation from home page to information and order links for specific products.
-· Obvious shopping links or buttons.
-· Minimal and effective security notifications or messages.
-· Consistent layout of product information.
+* Knowing when an item was saved or not saved in the shopping cart.
+* Returning to different parts of the site after adding an item to the shopping cart.
+* Easy scanning and selecting items in a list.
+* Effective categorical organization of products.
+* Simple navigation from home page to information and order links for specific products.
+* Obvious shopping links or buttons.
+* · Minimal and effective security notifications or messages.
+* · Consistent layout of product information.
 
 Another important factor in the design of an e-commerce site is feedback. The interactive cycle between a user and a web site is not complete until the web site responds to a command entered by the user. According to Norman, "feedback--sending back to the user information about what action has actually been done, what result has been accomplished--is a well known concept in the science of control and information theory. Imagine trying to talk to someone when you cannot even hear your own voice, or trying to draw a picture with a pencil that leaves no mark: there would be no feedback".
 
