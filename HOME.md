@@ -17,6 +17,5 @@
 | 4.4 | [H2 Database](https://github.com/sampda/FashionWardrobe/wiki/H2 Database) |
 | 4.5 | [Spring MVC](https://github.com/sampda/FashionWardrobe/wiki/Spring MVC) |
 | 5 | [ScreenShots](https://github.com/sampda/FashionWardrobe/wiki/ScreenShots) |
-| 6 | [Limitations And Future Development](https://github.com/sampda/FashionWardrobe/wiki/Limitations) |
 | 7 | [Conclusion](https://github.com/sampda/FashionWardrobe/wiki/Conclusion) |
 
