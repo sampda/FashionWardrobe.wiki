@@ -1,7 +1,7 @@
 | #| Table of Contents |
 | --- | --- |
 | 1 | [Introduction](https://github.com/sampda/FashionWardrobe/wiki/Introduction) |
-| 2 | [Literature Survey](https://github.com/sampda/FashionWardrobe/wiki/LiteratureSurvey ) |
+| 2 | [Literature Survey](https://github.com/sampda/FashionWardrobe/wiki/LITERATURE-SURVEY) |
 | 3 | [Scope & Objective](https://github.com/sampda/FashionWardrobe/wiki/Scope&Objective) |
 | 4 | [Software & Technologies](https://github.com/sampda/FashionWardrobe/wiki/Software&Technologies) |
 | 4.1 | [Eclipse Neon](https://github.com/sampda/FashionWardrobe/wiki/EclipseNeon) |
